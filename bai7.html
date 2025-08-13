@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
+<script>
+    let soPhut = parseInt(prompt("Nhập số phút đã gọi:"));
+    let cuocPhi = 25000;
+
+    if (soPhut <= 50) {
+        cuocPhi += soPhut * 600;
+    } else if (soPhut <= 200) {
+        cuocPhi += 50 * 600 + (soPhut - 50) * 400;
+    } else {
+        cuocPhi += 50 * 600 + 150 * 400 + (soPhut - 200) * 200;
+    }
+
+    alert("Số phút đã gọi: " + soPhut +
+        "\nTổng cước phí: " + cuocPhi.toLocaleString("vi-VN") + " VND");
+
+</script>

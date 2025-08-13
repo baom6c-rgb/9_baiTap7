@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
+<script>
+    let diemKiemTra = parseFloat(prompt("Nhập điểm bài kiểm tra:"));
+    let diemGiuaKy = parseFloat(prompt("Nhập điểm thi giữa kỳ:"));
+    let diemCuoiKy = parseFloat(prompt("Nhập điểm thi cuối kỳ:"));
+
+    let tb = (diemKiemTra + diemGiuaKy + diemCuoiKy) / 3;
+
+    let xepLoai;
+
+    if (tb >= 8) {
+        xepLoai = "Xuất sắc";
+    } else if (tb >= 6.5) {
+        xepLoai = "Giỏi";
+    } else if (tb >= 5) {
+        xepLoai = "Trung bình";
+    } else {
+        xepLoai = "Yếu";
+    }
+
+    alert("Điểm trung bình: " + tb.toFixed(2) + "\nXếp loại: " + xepLoai);
+
+</script>

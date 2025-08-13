@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <input type="text" id="a" placeholder="Nhập số a">
+    <input type="text" id="b" placeholder="Nhập số b">
+    <button onclick="test()">Test</button>
+    <p id="result"></p>
+</body>
+</html>
+<script>
+    function test(){
+        let a = parseInt(document.getElementById("a").value);
+        let b = parseInt(document.getElementById("b").value);
+        let kq =document.getElementById("result");
+
+        if (b!==0) {
+            if (a % b === 0) {
+                kq.innerText = 'a chia het cho b';
+            } else {
+                kq.innerText = 'a khong chia het cho b';
+            }
+        } else {
+            kq.innerText = 'b phai khac 0';
+        }
+    }
+</script>

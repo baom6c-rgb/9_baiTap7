@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
+<script>
+    let doanhSo = parseFloat(prompt("Nhập doanh số bán hàng (VND):"));
+    let hoaHong;
+
+    if (doanhSo >= 10000000) {
+        hoaHong = doanhSo * 0.10;
+    } else if (doanhSo >= 5000000) {
+        hoaHong = doanhSo * 0.07;
+    } else if (doanhSo >= 2000000) {
+        hoaHong = doanhSo * 0.05;
+    } else {
+        hoaHong = doanhSo * 0.02;
+    }
+
+    alert("Doanh số: " + doanhSo.toLocaleString("vi-VN") + " VND" +
+        "\nHoa hồng nhận được: " + hoaHong.toLocaleString("vi-VN") + " VND");
+
+</script>
